@@ -1,0 +1,28 @@
+<button routerLink="/hero">Ir al Hero</button>
+
+<hr />
+
+<main>
+    <h1>Counter with zone.js</h1>
+    <h2>{{ counter }}</h2>
+    <button (click)="variation(1)">+</button>
+    <button (click)="variation(0)">=0</button>
+    <button (click)="variation(-1)">-</button>
+</main>
+
+<hr />
+<hr />
+
+<main class="hola">
+    <h1 class="hola_h">Counter with signals</h1>
+    <h2>{{ counter_signal() }}</h2>
+    <button (click)="variation_signal(1)">+</button>
+    <button (click)="variation_signal(0)">=0</button>
+    <button (click)="variation_signal(-1)">-</button>
+</main>
+
+<hr />
+
+<button (click)="variation_both(1)">+</button>
+<button (click)="variation_both(0)">=0</button>
+<button (click)="variation_both(-1)">-</button>
