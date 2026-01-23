@@ -1,9 +1,7 @@
-import { Component, signal } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { Component, computed, signal } from '@angular/core';
 
 @Component({
   selector: 'app-hero-page',
-  imports: [RouterLink],
   templateUrl: './hero-page.html',
   styleUrl: './hero-page.scss',
 })
@@ -11,9 +9,7 @@ export class HeroPage {
   protected readonly name = signal("Ironman")
   protected readonly age = signal(45)
 
-  protected getHeroDescription() {
-    return `${this.name()} - ${this.age()}`
-  }
+  protected getHeroDescription = computed(() => `${this.name()} - ${this.age()}`)
 
   protected changeHero() {
     this.name.set("Spiderman")

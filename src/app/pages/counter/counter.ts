@@ -1,9 +1,7 @@
 import { Component, signal } from '@angular/core';
-import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-counter',
-  imports: [RouterLink],
   templateUrl: './counter.html',
   styleUrl: './counter.scss',
 })
